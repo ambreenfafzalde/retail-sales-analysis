@@ -67,3 +67,54 @@ and the Snowflake Python Connector.
 Run the following command from the project root:
 
 `python python_automation/etl_validation.py`
+
+
+## Project Architecture
+
+AWS S3 → Snowflake Raw Table → Snowpark Transformation
+→ Snowflake Transformed Table → Streamlit Dashboard
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| AWS S3 | Source data storage |
+| Snowflake | Data storage and processing |
+| SQL | Data validation and reconciliation |
+| Python | ETL automation and exception handling |
+| Snowpark | Data transformation and aggregation |
+| Streamlit | Data visualization |
+| GitHub | Version control |
+
+## Business Findings
+
+- Total revenue: $52,725.07
+- Total units sold: 1,010
+- Average revenue per unit: $52.20
+- Highest-performing product: Product C
+- Highest-performing region: North
+- Product C generated 44.3% of total revenue.
+
+## Dashboard Screenshots
+
+### Sales Overview
+
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+### Regional and Monthly Sales
+
+![Regional and Monthly Sales](screenshots/regional_monthly_sales.png)
+
+### Units Sold vs Revenue
+
+![Units Sold vs Revenue](screenshots/units_vs_revenue.png)
+
+## Conclusion
+
+Successfully developed an end-to-end retail sales
+data pipeline using AWS S3, Snowflake, Python,
+Snowpark and Streamlit.
+
+Performed data quality testing, source-to-target
+reconciliation, data transformation and business
+metric calculations.

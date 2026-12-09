@@ -46,6 +46,6 @@ print(df['region'].unique())
 
 
 
-# Unique Categories
-print('**** Unique Categories *****')
+# Unique Products
+print('**** Unique Products *****')
 print(df['product'].unique())
