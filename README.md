@@ -26,8 +26,7 @@
 
 
 # Snow Flake credentials
-ambreenafzal
-Thisismysnowflakepassword12
+SNOWFLAKE_PASSWORD=<your_password>
 
 
 - Bucket: retail-sales-analysis-raw
